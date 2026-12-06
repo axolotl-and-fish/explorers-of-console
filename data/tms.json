@@ -288,5 +288,195 @@
     "move_name": "Spin Slash",
     "value": 500,
     "rarity": "Common"
+  },
+  {
+    "move_name": "Spin Slash",
+    "value": 500,
+    "rarity": "Common"
+  },
+  {
+    "move_name": "Dynamic Punch",
+    "value": 1500,
+    "rarity": "Very Rare"
+  },
+  {
+    "move_name": "Headbutt",
+    "value": 300,
+    "rarity": "Common"
+  },
+  {
+    "move_name": "Curse",
+    "value": 800,
+    "rarity": "Rare"
+  },
+  {
+    "move_name": "Rollout",
+    "value": 3500,
+    "rarity": "Epic"
+  },
+  {
+    "move_name": "Zap Cannon",
+    "value": 3000,
+    "rarity": "Epic"
+  },
+  {
+    "move_name": "Rock Smash",
+    "value": 700,
+    "rarity": "Uncommon"
+  },
+  {
+    "move_name": "Psych Up",
+    "value": 500,
+    "rarity": "Uncommon"
+  },
+  {
+    "move_name": "Hidden Power",
+    "value": 200,
+    "rarity": "Common"
+  },
+  {
+    "move_name": "Sunny Day",
+    "value": 1000,
+    "rarity": "Rare"
+  },
+  {
+    "move_name": "Sweet Scent",
+    "value": 400,
+    "rarity": "Common"
+  },
+  {
+    "move_name": "Snore",
+    "value": 3000,
+    "rarity": "Epic"
+  },
+  {
+    "move_name": "Icy Wind",
+    "value": 1000,
+    "rarity": "Very Rare"
+  },
+  {
+    "move_name": "Protect",
+    "value": 500,
+    "rarity": "Uncommon"
+  },
+  {
+    "move_name": "Rain Dance",
+    "value": 1000,
+    "rarity": "Rare"
+  },
+  {
+    "move_name": "Giga Drain",
+    "value": 1500,
+    "rarity": "Very Rare"
+  },
+  {
+    "move_name": "Endure",
+    "value": 500,
+    "rarity": "Uncommon"
+  },
+  {
+    "move_name": "Frustration",
+    "value": 250,
+    "rarity": "Common"
+  },
+  {
+    "move_name": "Iron Tail",
+    "value": 2250,
+    "rarity": "Epic"
+  },
+  {
+    "move_name": "Dragon Breath",
+    "value": 900,
+    "rarity": "Rare"
+  },
+  {
+    "move_name": "Return",
+    "value": 500,
+    "rarity": "Uncommon"
+  },
+  {
+    "move_name": "Shadow Ball",
+    "value": 1500,
+    "rarity": "Very Rare"
+  },
+  {
+    "move_name": "Mud-Slap",
+    "value": 400,
+    "rarity": "Common"
+  },
+  {
+    "move_name": "Ice Punch",
+    "value": 1000,
+    "rarity": "Rare"
+  },
+  {
+    "move_name": "Swagger",
+    "value": 300,
+    "rarity": "Common"
+  },
+  {
+    "move_name": "Sleep Talk",
+    "value": 4000,
+    "rarity": "Legendary"
+  },
+  {
+    "move_name": "Sludge Bomb",
+    "value": 1200,
+    "rarity": "Rare"
+  },
+  {
+    "move_name": "Sandstorm",
+    "value": 1250,
+    "rarity": "Rare"
+  },
+  {
+    "move_name": "Defense Curl",
+    "value": 250,
+    "rarity": "Common"
+  },
+  {
+    "move_name": "Thunder Punch",
+    "value": 1000,
+    "rarity": "Rare"
+  },
+  {
+    "move_name": "Attract",
+    "value": 8000,
+    "rarity": "Legendary"
+  },
+  {
+    "move_name": "Thief",
+    "value": 999,
+    "rarity": "Rare"
+  },
+  {
+    "move_name": "Steel Wing",
+    "value": 1500,
+    "rarity": "Very Rare"
+  },
+  {
+    "move_name": "Fire Punch",
+    "value": 1000,
+    "rarity": "Rare"
+  },
+  {
+    "move_name": "Fury Cutter",
+    "value": 3000,
+    "rarity": "Epic"
+  },
+  {
+    "move_name": "Nightmare",
+    "value": 666,
+    "rarity": "Uncommon"
+  },
+  {
+    "move_name": "Whirlpool",
+    "value": 800,
+    "rarity": "Rare"
+  },
+  {
+    "move_name": "Waterfall",
+    "value": 1000,
+    "rarity": "Rare"
   }
 ]
